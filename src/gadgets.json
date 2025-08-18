@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "brand": "Template",
+    "type": "Smartphone",
+    "name": "Template Model X",
+    "imageUrl": "/images/phone.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Template",
+    "type": "Laptop",
+    "name": "TemplateBook Pro",
+    "imageUrl": "/images/laptop.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Template",
+    "type": "Headphones",
+    "name": "TemplatePods",
+    "imageUrl": "/images/headphones.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "Template",
+    "type": "Smartwatch",
+    "name": "Template Watch",
+    "imageUrl": "/images/watch.jpg"
+  }
+]
