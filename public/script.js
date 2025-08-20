@@ -18,9 +18,14 @@ document.addEventListener('DOMContentLoaded', () => {
         const type = document.createElement('p');
         type.textContent = gadget.type;
 
+        const price = document.createElement('p');
+        price.textContent = `$${gadget.price.toFixed(2)}`;
+        price.className = 'gadget-price';
+
         card.appendChild(image);
         card.appendChild(name);
         card.appendChild(type);
+        card.appendChild(price);
 
         // Add click event to navigate to detail page
         card.addEventListener('click', () => {

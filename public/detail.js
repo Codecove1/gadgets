@@ -18,7 +18,8 @@ document.addEventListener('DOMContentLoaded', () => {
               <h2>${gadget.name}</h2>
               <p><strong>Brand:</strong> ${gadget.brand}</p>
               <p><strong>Type:</strong> ${gadget.type}</p>
-              <p>This is a detailed description of the ${gadget.name}. It is a high-quality product from ${gadget.brand}, perfect for all your needs.</p>
+              <p><strong>Price:</strong> $${gadget.price.toFixed(2)}</p>
+              <p>${gadget.description}</p>
             </div>
           </div>
         `;

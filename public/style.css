@@ -63,6 +63,12 @@ main {
     font-size: 0.9rem;
 }
 
+.gadget-price {
+    color: #007bff;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
 /* Detail Page Styles */
 .gadget-detail {
   display: flex;
